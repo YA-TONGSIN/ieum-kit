@@ -68,6 +68,6 @@ Before sharing: search the whole folder for your own name, accounts and paths an
 
 ## Companion tool
 
-Ieum Guard is a separate, paid add-on ($5, personal-use license) that reads a plain-text corrections log and flags mistakes that repeat, so you can decide whether to add an automatic check. The kit works fine without it: https://5839425445169.gumroad.com/l/ieum-guard
+Ieum Guard is a separate paid companion tool ($5, personal-use license). It fingerprints your agent's rule files, shows what changed, tracks which ones were read this session, and flags corrections that repeat. The kit works fine without it: https://5839425445169.gumroad.com/l/ieum-guard
 
-Version 0.1.1
+Version 0.1.2
